@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-community
+langchain-experimental
+langchain-huggingface
+youtube-transcript-api
+faiss-cpu
+sentence-transformers
